@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projects | NEON_SUBSTRATE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#11131d",
+                        "on-secondary-container": "#e8fbff",
+                        "primary-container": "#a98fff",
+                        "tertiary-fixed": "#ff8fa9",
+                        "tertiary-container": "#fd3e80",
+                        "on-primary-fixed": "#000000",
+                        "on-primary-fixed-variant": "#32008a",
+                        "inverse-primary": "#6834eb",
+                        "tertiary-fixed-dim": "#ff769b",
+                        "surface-container-high": "#1c1f2b",
+                        "on-secondary-fixed": "#003a42",
+                        "on-tertiary": "#48001c",
+                        "on-tertiary-container": "#100003",
+                        "outline": "#737580",
+                        "on-background": "#f0f0fd",
+                        "on-error": "#490013",
+                        "tertiary-dim": "#ff6c95",
+                        "secondary-container": "#006875",
+                        "primary-dim": "#7e51ff",
+                        "primary": "#b6a0ff",
+                        "on-surface-variant": "#aaaab7",
+                        "inverse-surface": "#faf8ff",
+                        "on-tertiary-fixed": "#380014",
+                        "error-container": "#a70138",
+                        "background": "#0c0e17",
+                        "error-dim": "#d73357",
+                        "surface-container-lowest": "#000000",
+                        "error": "#ff6e84",
+                        "surface-variant": "#222532",
+                        "on-secondary": "#004d57",
+                        "surface-container-highest": "#222532",
+                        "surface-container": "#171924",
+                        "primary-fixed-dim": "#9c7eff",
+                        "on-tertiary-fixed-variant": "#770033",
+                        "on-secondary-fixed-variant": "#005964",
+                        "surface-bright": "#282b3a",
+                        "secondary": "#00e3fd",
+                        "secondary-dim": "#00d4ec",
+                        "secondary-fixed": "#26e6ff",
+                        "on-surface": "#f0f0fd",
+                        "primary-fixed": "#a98fff",
+                        "on-primary-container": "#280072",
+                        "on-error-container": "#ffb2b9",
+                        "surface-tint": "#b6a0ff",
+                        "inverse-on-surface": "#53545f",
+                        "on-primary": "#340090",
+                        "surface-dim": "#0c0e17",
+                        "outline-variant": "#464752",
+                        "secondary-fixed-dim": "#00d7f0",
+                        "tertiary": "#ff6c95",
+                        "surface": "#0c0e17"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0c0e17;
+            color: #f0f0fd;
+            font-family: 'Manrope', sans-serif;
+        }
+        .glass {
+            background: rgba(34, 37, 50, 0.6);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0c0e17]/80 backdrop-blur-xl shadow-2xl shadow-black/40">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#b6a0ff]" data-icon="architecture">architecture</span>
+<h1 class="text-2xl font-bold tracking-tighter text-[#f0f0fd] uppercase font-['Space_Grotesk']">NEON_SUBSTRATE</h1>
+</div>
+<div class="hidden md:flex items-center gap-8 font-['Space_Grotesk']">
+<a class="text-[#f0f0fd]/70 hover:text-[#f0f0fd] transition-colors" href="#">Hero</a>
+<a class="text-[#b6a0ff] font-bold border-b-2 border-[#b6a0ff] pb-1" href="#">Projects</a>
+<a class="text-[#f0f0fd]/70 hover:text-[#f0f0fd] transition-colors" href="#">Experience</a>
+<a class="text-[#f0f0fd]/70 hover:text-[#f0f0fd] transition-colors" href="#">Skills</a>
+<a class="text-[#f0f0fd]/70 hover:text-[#f0f0fd] transition-colors" href="#">Contact</a>
+</div>
+<button class="material-symbols-outlined text-[#b6a0ff] p-2 hover:bg-[#222532]/50 rounded-full transition-all duration-300" data-icon="menu">menu</button>
+</div>
+</header>
+<!-- NavigationDrawer (Sidebar for Desktop) -->
+<aside class="fixed inset-y-0 left-0 w-64 z-[60] flex flex-col bg-[#11131d] rounded-r-2xl shadow-[20px_0_40px_rgba(0,0,0,0.4)] hidden lg:flex">
+<div class="p-8">
+<div class="text-xl font-black text-[#b6a0ff] mb-8 font-['Space_Grotesk']">ARCHITECT</div>
+<div class="flex items-center gap-4 mb-10">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="Developer" class="w-full h-full object-cover" data-alt="close-up portrait of a professional male software engineer with glasses and a thoughtful expression in a dimly lit modern tech environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGjVGF9AXOKxkgqUzTVP_tvLp7OwtZaQWVCR-YB2KE3cVagL-W-2l3AESzlxjPctqkBYX5R-cw1Hg4SP-5eF_EUzbOCu20DEpmq0JAu-qUaYa1nq4YshS9lxCtzeujgngzfSlw5YnMwuvYcZUU64oeJ9zC6Rx69P78bLwcU8AuiWmiz735bZ8sIWH-r6ypB_VM3PKqUYWzPwOd4jSXaFAC0BE3TIwu8lU9bAjzI46VTr2Agg1dYsfDMK6UAXejIdlulmjkmeGpzpc"/>
+</div>
+<div>
+<p class="text-[#b6a0ff] text-sm font-bold uppercase tracking-wider">MERN Architect</p>
+<p class="text-[#f0f0fd]/50 text-xs">Full-Stack Engineer</p>
+</div>
+</div>
+<nav class="space-y-2">
+<a class="flex items-center gap-4 px-4 py-3 text-[#f0f0fd]/50 hover:text-[#f0f0fd] hover:bg-[#222532] transition-colors font-['Manrope'] font-medium uppercase tracking-[0.1em] text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span> Hero
+                </a>
+<a class="flex items-center gap-4 px-4 py-3 bg-[#222532] text-[#00e3fd] rounded-lg font-['Manrope'] font-medium uppercase tracking-[0.1em] text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span> Projects
+                </a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#f0f0fd]/50 hover:text-[#f0f0fd] hover:bg-[#222532] transition-colors font-['Manrope'] font-medium uppercase tracking-[0.1em] text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="timeline">timeline</span> Experience
+                </a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#f0f0fd]/50 hover:text-[#f0f0fd] hover:bg-[#222532] transition-colors font-['Manrope'] font-medium uppercase tracking-[0.1em] text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span> Skills
+                </a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#f0f0fd]/50 hover:text-[#f0f0fd] hover:bg-[#222532] transition-colors font-['Manrope'] font-medium uppercase tracking-[0.1em] text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span> Contact
+                </a>
+</nav>
+</div>
+<div class="mt-auto p-8">
+<span class="text-[#f0f0fd]/30 text-[10px] tracking-widest uppercase">v1.0.4</span>
+</div>
+</aside>
+<main class="lg:ml-64 pt-32 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Title -->
+<div class="mb-20 max-w-3xl">
+<h2 class="text-5xl md:text-7xl font-bold font-headline tracking-tighter mb-6 leading-[0.9]">
+                CRAFTED <span class="text-primary italic">STRUCTURES</span> <br/> IN THE DIGITAL VOID.
+            </h2>
+<p class="text-on-surface-variant text-lg md:text-xl font-body max-w-xl leading-relaxed">
+                An curated exhibit of high-performance full-stack applications. Each project is an architectural study in data integrity and fluid interaction.
+            </p>
+</div>
+<!-- Filter Bar -->
+<div class="flex flex-wrap gap-4 mb-16 items-center">
+<span class="label-md uppercase tracking-[0.2em] text-[10px] text-tertiary font-bold mr-4">Filter By Category:</span>
+<button class="px-6 py-2 rounded-full glass border border-outline-variant/20 text-on-surface text-sm font-medium hover:bg-primary/20 transition-all duration-300">All Systems</button>
+<button class="px-6 py-2 rounded-full bg-primary/10 border border-primary/30 text-primary text-sm font-medium transition-all duration-300">SaaS Dashboards</button>
+<button class="px-6 py-2 rounded-full glass border border-outline-variant/20 text-on-surface text-sm font-medium hover:bg-primary/20 transition-all duration-300">Real-time Apps</button>
+<button class="px-6 py-2 rounded-full glass border border-outline-variant/20 text-on-surface text-sm font-medium hover:bg-primary/20 transition-all duration-300">Creative Engines</button>
+</div>
+<!-- Project Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Project Card 1: Large Featured -->
+<div class="md:col-span-8 group relative rounded-xl overflow-hidden bg-surface-container-highest transition-all duration-500 hover:scale-[1.01] hover:shadow-2xl hover:shadow-primary/10">
+<div class="aspect-[16/9] w-full overflow-hidden">
+<img alt="Data Dashboard" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-100" data-alt="complex futuristic data visualization dashboard with neon blue and purple accents on a deep dark background with abstract geometric shapes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIaETj2NILxkzQaWjgHhPaKlzepenaCyIBQpCVntvkOuw89eWCSNobOgyrifXdyI-TC-eTtVy0t-7gopk14_i_JEVu0NdHH8KWO_RAzZK_OPgtOyXG4UVfxTi2tlt83V_yKzGlw-4Xa5APvEZi8qQ5sxi3V-xD9C9TzefJsYShhhpanOWgTL85W9vGZjZf4kmVEFTaefvs5ym0iBdhQ468H8pmA47CleWyraLGTRjnqO3eBD8DlW7xntT4OWxGWnIRw_nWUvLkpQ0"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent p-8 flex flex-col justify-end">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 rounded-md bg-secondary-container text-on-secondary-container text-[10px] font-bold uppercase tracking-widest">React</span>
+<span class="px-3 py-1 rounded-md bg-secondary-container text-on-secondary-container text-[10px] font-bold uppercase tracking-widest">D3.js</span>
+<span class="px-3 py-1 rounded-md bg-secondary-container text-on-secondary-container text-[10px] font-bold uppercase tracking-widest">Node.js</span>
+</div>
+<h3 class="text-3xl font-headline font-bold mb-2">NEURAL_NET ANALYTICS</h3>
+<p class="text-on-surface-variant max-w-lg font-body text-sm leading-relaxed mb-6">
+                        A real-time monitoring suite for edge-computing nodes. Leverages Express-based microservices and a sharded MongoDB cluster for sub-millisecond data ingestion.
+                    </p>
+<div class="flex items-center gap-4">
+<button class="px-8 py-3 rounded-md bg-gradient-to-br from-primary to-primary-dim text-on-primary font-bold text-xs uppercase tracking-widest shadow-lg shadow-primary/20 active:scale-95 transition-all">Launch Shell</button>
+<button class="p-3 rounded-md glass border border-secondary/20 text-secondary hover:bg-secondary/10 transition-all"><span class="material-symbols-outlined" data-icon="code">code</span></button>
+</div>
+</div>
+</div>
+<!-- Project Card 2: Small Vert -->
+<div class="md:col-span-4 group rounded-xl bg-surface-container-highest overflow-hidden flex flex-col hover:shadow-2xl transition-all duration-500">
+<div class="aspect-square w-full relative">
+<img alt="Abstract App" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="minimalist abstract 3d composition with flowing metallic spheres and holographic light surfaces in deep violet and teal color palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvUudNAhDWlhgM3FHmqUcAXx3fv8X89OgbA_K_R-F2wChpI8bCed8wurRwn_1F6WY6NZzWsnYKxPeJXBd27XPBhKso_yTVS2lv0hMKB4cK9ifbKFR-8F_ychCT0aq6JbKZhH8ilO9g9GZZjDh2pmogJwVWb2p95b9BkgUPxPp_1gmtIatl9pkffJe77OOH3vzfxY3D2r3JlyqOvd2iV5ig_TOTe0GWRbTTw-Hy4ZStrUH66584GhDczmMOZshSg8hKBKI3Qs24gMw"/>
+<div class="absolute top-4 right-4 bg-tertiary-container px-3 py-1 rounded-md text-[10px] font-bold uppercase tracking-tighter text-on-tertiary-container">Experimental</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-xl font-headline font-bold mb-2">GLITCH_STREAM</h3>
+<p class="text-on-surface-variant font-body text-xs leading-relaxed mb-6">
+                        P2P video streaming experiment using WebRTC and an Express signaling server with Socket.io integration.
+                    </p>
+<div class="mt-auto flex flex-wrap gap-2">
+<span class="text-[10px] font-bold text-secondary tracking-widest">#MONGODB</span>
+<span class="text-[10px] font-bold text-secondary tracking-widest">#WEBRTC</span>
+</div>
+</div>
+</div>
+<!-- Project Card 3: Wide Bottom -->
+<div class="md:col-span-6 group rounded-xl bg-surface-container-low overflow-hidden flex flex-col md:flex-row hover:bg-surface-container-highest transition-all duration-300">
+<div class="md:w-1/2 aspect-square md:aspect-auto">
+<img alt="Blockchain UI" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="sleek modern cryptocurrency app interface mockup with glassmorphism elements and dark navy aesthetic with bright accent glows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6gAr10AdNeFHmULm_3V-2pitwK-Q_J2WGBkAbr4qDbIo7z45pq8kcO4ikZ1BFkcxHXkSLe5BP_RVgZX48k2RoHlQh9RDhfPoWFUZd5gs8uPALbxlSUVHoWsI4cV4E4V6KAREbM8SL7mi8lglGA22V2nHInMOkv-CxJkXqnWiB0P5JVxFwlO_wB7y6hbdFwdIREXWWsSTtoDYjG_fNaE3pjmahGHFyA98VsZqBHYsMzderU-psZ5ijtRnsZh1sHqxvuv8FM5e2o10"/>
+</div>
+<div class="md:w-1/2 p-8">
+<h3 class="text-xl font-headline font-bold mb-3 uppercase tracking-tight">KRYPT_LEDGER</h3>
+<p class="text-on-surface-variant font-body text-sm leading-relaxed mb-6">
+                        Decentralized asset tracker built with the MERN stack and Ethers.js integration for Ethereum mainnet monitoring.
+                    </p>
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-[10px] font-bold text-outline uppercase tracking-widest">
+<span class="material-symbols-outlined text-xs" data-icon="check_circle">check_circle</span>
+                            Secure OAuth 2.0
+                        </div>
+<div class="flex items-center gap-3 text-[10px] font-bold text-outline uppercase tracking-widest">
+<span class="material-symbols-outlined text-xs" data-icon="check_circle">check_circle</span>
+                            Zustand State Mgmt
+                        </div>
+</div>
+</div>
+</div>
+<!-- Project Card 4: Wide Bottom 2 -->
+<div class="md:col-span-6 group rounded-xl bg-surface-container-low overflow-hidden flex flex-col md:flex-row hover:bg-surface-container-highest transition-all duration-300">
+<div class="md:w-1/2 p-8 flex flex-col">
+<h3 class="text-xl font-headline font-bold mb-3 uppercase tracking-tight">SYNAPSE_CRM</h3>
+<p class="text-on-surface-variant font-body text-sm leading-relaxed mb-6">
+                        A focused CRM for architecture firms. Includes automated invoicing via Node-Mailer and dynamic SVG generation for site reports.
+                    </p>
+<div class="mt-auto">
+<a class="text-tertiary text-xs font-bold uppercase tracking-widest inline-flex items-center gap-2 hover:gap-4 transition-all duration-300" href="#">
+                            Explore Project <span class="material-symbols-outlined text-sm" data-icon="east">east</span>
+</a>
+</div>
+</div>
+<div class="md:w-1/2 aspect-square md:aspect-auto">
+<img alt="CRM Interface" class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105" data-alt="minimalist architectural blueprints overlayed with a clean software interface featuring charts and data grids in a dark tech style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLwcWDdYZ2_XOmsxnVbtfS52FV1-Mhh8IapVCd9oU1_zuiXglIoZ2hNfum_GKj6Uo1ZFzw9E4L1tmA3CPgnD-tALLDLSYf1Y6IJ3fU1XyEkfqnpPo-J9t2vzlU-jR6yIpYbEkiOdOrmPRt41wetoI4743JAFcxgXbrEDYUuUyEt9chO5ACb9T8sXRqJqcskUm-Kgyer5mgKx6RFa7Q9U9dR7tJFcn58B5JMxW44twgsJOIrF4tMpp5PSo9LN68xFMGZJ6C0bfHWZ4"/>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0c0e17] w-full pt-20 pb-10 mt-20">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<p class="text-[#f0f0fd]/40 font-['Manrope'] text-[0.75rem] tracking-widest uppercase">
+                © 2024 DIGITAL ARCHITECT. BUILT WITH MERN.
+            </p>
+<div class="flex gap-8">
+<a class="text-[#f0f0fd]/40 hover:text-[#ff6c95] transition-all font-['Manrope'] text-[0.75rem] tracking-widest uppercase hover:underline underline-offset-4" href="#">Github</a>
+<a class="text-[#f0f0fd]/40 hover:text-[#ff6c95] transition-all font-['Manrope'] text-[0.75rem] tracking-widest uppercase hover:underline underline-offset-4" href="#">LinkedIn</a>
+<a class="text-[#f0f0fd]/40 hover:text-[#ff6c95] transition-all font-['Manrope'] text-[0.75rem] tracking-widest uppercase hover:underline underline-offset-4" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+<!-- FAB (Suppressed on Details/Settings but keeping for Portfolio main) -->
+<div class="fixed bottom-8 right-8 z-50">
+<button class="w-14 h-14 rounded-full bg-primary text-on-primary shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</body></html>

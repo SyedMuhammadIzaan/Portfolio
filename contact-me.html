@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#11131d",
+                    "on-secondary-container": "#e8fbff",
+                    "primary-container": "#a98fff",
+                    "tertiary-fixed": "#ff8fa9",
+                    "tertiary-container": "#fd3e80",
+                    "on-primary-fixed": "#000000",
+                    "on-primary-fixed-variant": "#32008a",
+                    "inverse-primary": "#6834eb",
+                    "tertiary-fixed-dim": "#ff769b",
+                    "surface-container-high": "#1c1f2b",
+                    "on-secondary-fixed": "#003a42",
+                    "on-tertiary": "#48001c",
+                    "on-tertiary-container": "#100003",
+                    "outline": "#737580",
+                    "on-background": "#f0f0fd",
+                    "on-error": "#490013",
+                    "tertiary-dim": "#ff6c95",
+                    "secondary-container": "#006875",
+                    "primary-dim": "#7e51ff",
+                    "primary": "#b6a0ff",
+                    "on-surface-variant": "#aaaab7",
+                    "inverse-surface": "#faf8ff",
+                    "on-tertiary-fixed": "#380014",
+                    "error-container": "#a70138",
+                    "background": "#0c0e17",
+                    "error-dim": "#d73357",
+                    "surface-container-lowest": "#000000",
+                    "error": "#ff6e84",
+                    "surface-variant": "#222532",
+                    "on-secondary": "#004d57",
+                    "surface-container-highest": "#222532",
+                    "surface-container": "#171924",
+                    "primary-fixed-dim": "#9c7eff",
+                    "on-tertiary-fixed-variant": "#770033",
+                    "on-secondary-fixed-variant": "#005964",
+                    "surface-bright": "#282b3a",
+                    "secondary": "#00e3fd",
+                    "secondary-dim": "#00d4ec",
+                    "secondary-fixed": "#26e6ff",
+                    "on-surface": "#f0f0fd",
+                    "primary-fixed": "#a98fff",
+                    "on-primary-container": "#280072",
+                    "on-error-container": "#ffb2b9",
+                    "surface-tint": "#b6a0ff",
+                    "inverse-on-surface": "#53545f",
+                    "on-primary": "#340090",
+                    "surface-dim": "#0c0e17",
+                    "outline-variant": "#464752",
+                    "secondary-fixed-dim": "#00d7f0",
+                    "tertiary": "#ff6c95",
+                    "surface": "#0c0e17"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {},
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(34, 37, 50, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #b6a0ff 0%, #7e51ff 100%);
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(182, 160, 255, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0c0e17]/80 backdrop-blur-xl shadow-2xl shadow-black/40">
+<nav class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#b6a0ff]">architecture</span>
+<span class="text-2xl font-bold tracking-tighter text-[#f0f0fd] uppercase font-headline">NEON_SUBSTRATE</span>
+</div>
+<!-- Desktop Nav Integration -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#f0f0fd]/70 hover:text-[#f0f0fd] transition-colors font-['Manrope'] font-medium uppercase tracking-[0.1em] text-xs" href="#">Hero</a>
+<a class="text-[#f0f0fd]/70 hover:text-[#f0f0fd] transition-colors font-['Manrope'] font-medium uppercase tracking-[0.1em] text-xs" href="#">Projects</a>
+<a class="text-[#f0f0fd]/70 hover:text-[#f0f0fd] transition-colors font-['Manrope'] font-medium uppercase tracking-[0.1em] text-xs" href="#">Experience</a>
+<a class="text-[#b6a0ff] font-bold border-b-2 border-[#b6a0ff] pb-1 font-['Manrope'] font-medium uppercase tracking-[0.1em] text-xs" href="#">Contact</a>
+<span class="material-symbols-outlined text-[#f0f0fd]/70 cursor-pointer hover:bg-[#222532]/50 p-2 rounded-full transition-all duration-300">menu</span>
+</div>
+<!-- Mobile Menu Trigger -->
+<div class="md:hidden">
+<span class="material-symbols-outlined text-[#f0f0fd]">menu</span>
+</div>
+</nav>
+</header>
+<main class="min-h-screen pt-32 pb-20 px-6 max-w-7xl mx-auto flex flex-col lg:flex-row gap-16 items-start">
+<!-- Sidebar Info Section -->
+<div class="w-full lg:w-1/3 space-y-12">
+<div class="space-y-4">
+<span class="text-label text-tertiary uppercase tracking-[0.2em] font-semibold text-xs">Communication Protocol</span>
+<h1 class="font-headline text-5xl md:text-6xl font-bold tracking-tighter text-on-surface">Initiate<br/>Connection</h1>
+<p class="text-on-surface-variant text-lg max-w-md leading-relaxed">
+                    Have a project in mind or just want to talk about system architecture? My terminal is always open for inquiries.
+                </p>
+</div>
+<div class="space-y-6">
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="p-3 rounded-xl bg-surface-container-highest group-hover:bg-primary-container/20 transition-colors duration-300">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest font-bold">Direct Link</p>
+<p class="text-on-surface font-medium">architect@neon-substrate.io</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="p-3 rounded-xl bg-surface-container-highest group-hover:bg-secondary-container/20 transition-colors duration-300">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest font-bold">Node Location</p>
+<p class="text-on-surface font-medium">Pacific Northwest, Edge Cluster</p>
+</div>
+</div>
+</div>
+<div class="pt-8">
+<p class="text-xs text-on-surface-variant uppercase tracking-widest font-bold mb-6">Network Nodes</p>
+<div class="flex gap-4">
+<a class="h-12 w-12 rounded-xl bg-surface-container-low flex items-center justify-center hover:bg-surface-container-highest hover:scale-110 transition-all duration-300" href="#">
+<img class="h-6 w-6 opacity-80" data-alt="minimalist white github logo icon for developer portfolio links on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw8EcnX5syWI2ai3naq4KUxr7Ea3Fq9yH2R1kFl-a59n-pGX88DepFcsn1BMcMOZwApnNQk90DlJCxEhbqTjKaYgm8RxNWMD2mGiWvll1iS5gPB62ihvJV4SDKqSeu9i4zq9Rnqtf34baESCj_8eMCIckAzP71tk_c67wJQAdFjt-_58_jxoZY9VaLjLTlwg2L4JXti3cCzUslYlg3loeU0AyfQezRTHV62wt2Pw8qoctiXt3aluShH5j1jgOEYBvp65P3f3lM220"/>
+</a>
+<a class="h-12 w-12 rounded-xl bg-surface-container-low flex items-center justify-center hover:bg-surface-container-highest hover:scale-110 transition-all duration-300" href="#">
+<img class="h-6 w-6 opacity-80" data-alt="minimalist white linkedin logo icon for professional social media links on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC2J9CkQd5iBRUQtTgmb1LD4vowozM3rM1RSGhL6h_AF4T__ryBmbdEa6oZfPUVPd4IuDIzcRAL0WKWg7sS0t_cIxDVrpkejBM7sxI8F5ta-6a5jmTILJGVIXh-5nXk9CzTlQvauxW8ByBUG5npYlTODsgV2RAwlvKfGyORyaXcbFPfZmOTOB1VWV_5B4Ogm2ihmLOS2Ify52SWobtRVwgcBxxD9PKRQDk-KbPadnWB3lrzzHjjQAieaUwvUJA-yO4ZH66xCTaibA"/>
+</a>
+<a class="h-12 w-12 rounded-xl bg-surface-container-low flex items-center justify-center hover:bg-surface-container-highest hover:scale-110 transition-all duration-300" href="#">
+<img class="h-6 w-6 opacity-80" data-alt="minimalist white twitter x logo icon for social media links on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoE4oe_0zPUlbTaGkdUdIRHXBGMglRhMHBgJ-eFQ6Z7gS2LYvbs36WTU6ap3siey0U1em-_A1kPC0mbdI99qoLlvJ4v37xHHDfDq7YTZ9TUyTii7t7lUwoTprtP_egA5WevP175FgJ13DdSHZVGR3oTVVh03N92Wk-RFMgctFEUZo9W7M7Paix351ITU1SIpPlcl13GjsJbRlYfJvOhTpn513O1ufHe-Yr4XcUJe4zOk15XRWZPsbe9ethME0MiKvEFgvZDf-iUUY"/>
+</a>
+</div>
+</div>
+</div>
+<!-- Form Canvas -->
+<div class="w-full lg:w-2/3">
+<div class="glass-card p-8 md:p-12 rounded-2xl shadow-2xl relative overflow-hidden">
+<!-- Decorative element -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-secondary/5 rounded-full blur-3xl"></div>
+<form class="relative z-10 space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="text-xs font-bold text-primary tracking-widest uppercase ml-1">Identity Name</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-xl p-4 text-on-surface placeholder:text-on-surface-variant/30 focus:ring-1 focus:ring-primary/50 transition-all" placeholder="e.g. John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold text-primary tracking-widest uppercase ml-1">Digital Address</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-xl p-4 text-on-surface placeholder:text-on-surface-variant/30 focus:ring-1 focus:ring-primary/50 transition-all" placeholder="email@domain.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold text-primary tracking-widest uppercase ml-1">Transmission Data</label>
+<textarea class="w-full bg-surface-container-lowest border-none rounded-xl p-4 text-on-surface placeholder:text-on-surface-variant/30 focus:ring-1 focus:ring-primary/50 transition-all resize-none" placeholder="Describe your project architecture..." rows="6"></textarea>
+</div>
+<div class="flex flex-col md:flex-row items-center justify-between gap-6 pt-4">
+<p class="text-xs text-on-surface-variant/60 leading-tight md:max-w-xs">
+                            By transmitting this form, you authorize the encryption and delivery of your data to our secure endpoint.
+                        </p>
+<button class="w-full md:w-auto px-10 py-4 rounded-xl primary-gradient text-on-primary font-bold tracking-tight hover:scale-105 active:scale-95 transition-all duration-200 shadow-xl shadow-primary/20 flex items-center justify-center gap-2">
+<span>Execute Connection</span>
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Footer Meta -->
+<div class="mt-12 flex flex-wrap gap-8 opacity-40">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span class="text-[0.65rem] font-bold uppercase tracking-widest">End-to-End Encryption</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">bolt</span>
+<span class="text-[0.65rem] font-bold uppercase tracking-widest">Instant Relay</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">shield</span>
+<span class="text-[0.65rem] font-bold uppercase tracking-widest">Spam Filter Active</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-20 pb-10 bg-[#0c0e17]">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-[#f0f0fd]/40 font-['Manrope'] text-[0.75rem] tracking-widest">
+                © 2024 DIGITAL ARCHITECT. BUILT WITH MERN.
+            </div>
+<div class="flex gap-8 items-center">
+<a class="text-[#f0f0fd]/40 hover:text-[#ff6c95] transition-all font-['Manrope'] text-[0.75rem] tracking-widest underline-offset-4 hover:underline" href="#">Github</a>
+<a class="text-[#f0f0fd]/40 hover:text-[#ff6c95] transition-all font-['Manrope'] text-[0.75rem] tracking-widest underline-offset-4 hover:underline" href="#">LinkedIn</a>
+<a class="text-[#f0f0fd]/40 hover:text-[#ff6c95] transition-all font-['Manrope'] text-[0.75rem] tracking-widest underline-offset-4 hover:underline" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+</body></html>
